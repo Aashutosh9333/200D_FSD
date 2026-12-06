@@ -1,0 +1,284 @@
+
+.right-panel {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* Common Card */
+
+.right-panel-card {
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e9ecf5;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(35, 48, 90, 0.04);
+}
+
+/* Card Heading */
+
+.right-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.panel-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.purple-icon {
+  color: #854dff;
+  background: #f0eaff;
+}
+
+.blue-icon {
+  color: #258bff;
+  background: #e9f3ff;
+}
+
+.right-panel-heading h3 {
+  margin: 0;
+  color: #17213d;
+  font-size: 15px;
+}
+
+.right-panel-heading p {
+  margin: 5px 0 0;
+  color: #8992aa;
+  font-size: 11px;
+}
+
+/* Daily Progress */
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.progress-stats h2 {
+  margin: 0;
+  color: #713bff;
+  font-size: 37px;
+}
+
+.progress-stats span {
+  color: #8992aa;
+  font-size: 11px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  margin-top: 15px;
+  background: #eeeafa;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #713bff,
+    #258bff
+  );
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.progress-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 13px;
+  color: #20bd78;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Weekly Activity */
+
+.weekly-summary {
+  margin-top: 22px;
+}
+
+.weekly-summary h2 {
+  font-size: 32px;
+  margin: 0;
+  color: #17213d;
+}
+
+.weekly-summary span {
+  display: block;
+  margin-top: 4px;
+  color: #8992aa;
+  font-size: 11px;
+}
+
+/* Chart */
+
+.weekly-chart {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 9px;
+  height: 145px;
+  margin-top: 18px;
+}
+
+.chart-column {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  height: 100%;
+}
+
+.chart-bar-area {
+  width: 100%;
+  height: 112px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 2px;
+  background: #f7f7fc;
+  border-radius: 7px;
+}
+
+.chart-bar {
+  width: 100%;
+  max-width: 22px;
+  min-height: 5px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(
+    180deg,
+    #258bff,
+    #713bff
+  );
+  transition: height 0.3s ease;
+}
+
+.chart-column span {
+  color: #8992aa;
+  font-size: 10px;
+}
+
+/* Achievement */
+
+.achievement-card {
+  position: relative;
+  overflow: hidden;
+  padding: 23px;
+  color: white;
+  border-radius: 18px;
+  background: linear-gradient(
+    140deg,
+    #7444ed,
+    #4232ae,
+    #283b94
+  );
+  box-shadow: 0 9px 22px rgba(91, 59, 200, 0.18);
+}
+
+.achievement-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trophy-icon {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  color: #ffda70;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+}
+
+.achievement-sparkle {
+  color: #ffdf79;
+}
+
+.achievement-label {
+  display: block;
+  margin-top: 20px;
+  color: #d8d0ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.achievement-card h3 {
+  margin: 9px 0;
+  font-size: 21px;
+}
+
+.achievement-card p {
+  color: #dedafa;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.achievement-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffdf79;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Quote */
+
+.quote-card {
+  padding: 22px;
+  border: 1px solid #e8e1ff;
+  border-radius: 18px;
+  background: #f5f1ff;
+  color: #713bff;
+}
+
+.quote-card p {
+  color: #48536f;
+  font-size: 13px;
+  line-height: 1.7;
+  font-style: italic;
+  margin: 12px 0;
+}
+
+.quote-card span {
+  color: #8992aa;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .right-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .right-panel {
+    grid-template-columns: 1fr;
+  }
+}

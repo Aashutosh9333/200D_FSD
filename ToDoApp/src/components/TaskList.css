@@ -1,0 +1,81 @@
+
+.task-list-section {
+  margin-top: 25px;
+  width: 100%;
+}
+
+/* Header */
+
+.task-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.task-list-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.task-list-heading-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: #713bff;
+  background: #efe8ff;
+  border-radius: 12px;
+}
+
+.task-list-header h2 {
+  color: #17213d;
+  font-size: 20px;
+  margin: 0;
+}
+
+.task-list-header p {
+  color: #8992aa;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+/* More Button */
+
+.task-more-button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: #75809c;
+  border: 1px solid #e9ecf5;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.task-more-button:hover {
+  color: #713bff;
+  background: #f4f0ff;
+}
+
+/* Task Container */
+
+.task-items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .task-list-header h2 {
+    font-size: 18px;
+  }
+
+  .task-list-title {
+    gap: 9px;
+  }
+}

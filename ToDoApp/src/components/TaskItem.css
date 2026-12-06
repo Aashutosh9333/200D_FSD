@@ -1,0 +1,156 @@
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 19px 20px;
+  background: #ffffff;
+  border: 1px solid #e9ecf5;
+  border-radius: 15px;
+  transition: all 0.25s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  border-color: #cfc1ff;
+  box-shadow: 0 7px 20px rgba(35, 48, 90, 0.06);
+}
+
+/* Status */
+
+.task-status {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.pending-icon {
+  color: #a7b0c5;
+}
+
+.completed-icon {
+  color: #20bd78;
+}
+
+/* Task Details */
+
+.task-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-title {
+  margin: 0;
+  color: #17213d;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.task-completed .task-title {
+  color: #a0a7b8;
+  text-decoration: line-through;
+}
+
+.task-metadata {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.task-category,
+.task-date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #8992aa;
+  font-size: 12px;
+}
+
+.task-date {
+  color: #75809c;
+}
+
+/* Priority */
+
+.task-priority {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.task-priority.high {
+  color: #ed536b;
+  background: #fff0f2;
+}
+
+.task-priority.normal {
+  color: #d99a2b;
+  background: #fff7e8;
+}
+
+.task-priority.medium {
+  color: #258bff;
+  background: #edf4ff;
+}
+
+.task-priority.low {
+  color: #20ad70;
+  background: #e9f9f0;
+}
+
+.task-priority.important {
+  color: #854dff;
+  background: #f1eaff;
+}
+
+/* Actions */
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #9ba4bb;
+}
+
+.task-actions span {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.task-actions span:first-child:hover {
+  color: #713bff;
+}
+
+.task-actions span:last-child:hover {
+  color: #ef5368;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .task-item {
+    gap: 10px;
+    padding: 15px 12px;
+    flex-wrap: wrap;
+  }
+
+  .task-details {
+    flex-basis: calc(100% - 45px);
+  }
+
+  .task-priority {
+    margin-left: 33px;
+  }
+
+  .task-actions {
+    margin-left: auto;
+  }
+}

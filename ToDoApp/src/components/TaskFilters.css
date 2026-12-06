@@ -1,0 +1,156 @@
+
+.task-filters-section {
+  margin-top: 30px;
+  width: 100%;
+}
+
+/* Heading */
+
+.task-filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.task-filters-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #17213d;
+  margin: 0;
+}
+
+.task-filters-header p {
+  color: #8992aa;
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+/* Sorting */
+
+.task-sort {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  border: 1px solid #e5e8f1;
+  background: white;
+  border-radius: 10px;
+  color: #75809c;
+}
+
+.task-sort select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #48536f;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Filter Tabs */
+
+.task-filter-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 12px 17px;
+
+  border: 1px solid #e6e9f2;
+  border-radius: 12px;
+
+  background: #ffffff;
+  color: #75809c;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-tab:hover {
+  transform: translateY(-2px);
+  border-color: #b9a1ff;
+}
+
+/* Count */
+
+.filter-count {
+  min-width: 23px;
+  height: 23px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 7px;
+  background: #f0f2f8;
+
+  font-size: 11px;
+}
+
+/* Blue */
+
+.filter-tab.blue.selected {
+  background: #edf4ff;
+  color: #258bff;
+  border-color: #b9d6ff;
+}
+
+.filter-tab.blue.selected .filter-count {
+  background: #258bff;
+  color: white;
+}
+
+/* Orange */
+
+.filter-tab.orange {
+  color: #df9628;
+}
+
+/* Green */
+
+.filter-tab.green {
+  color: #20ad70;
+}
+
+/* Purple */
+
+.filter-tab.purple {
+  color: #854dff;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .task-filters-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-filter-tabs {
+    gap: 8px;
+  }
+
+  .filter-tab {
+    flex: 1 1 calc(50% - 8px);
+    padding: 11px 9px;
+  }
+}
+
+@media (max-width: 400px) {
+  .filter-tab {
+    font-size: 12px;
+    gap: 6px;
+  }
+}
